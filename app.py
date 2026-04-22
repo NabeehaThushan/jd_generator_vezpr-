@@ -440,7 +440,7 @@ with st.sidebar:
     """, unsafe_allow_html=True)
 
     st.markdown("**API Configuration**")
-    api_key = st.text_input("OpenAI API Key", type="password", placeholder="sk-...")
+    api_key = st.secrets.get("OPENAI_API_KEY", "")
     model = st.selectbox("Model", ["gpt-4o-mini", "gpt-4o"], index=0)
 
     st.markdown("---")
