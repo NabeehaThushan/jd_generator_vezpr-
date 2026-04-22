@@ -9,7 +9,7 @@ streamlit run app.py
 ```
 
 ## Deploy to Streamlit Community Cloud
-Same steps as public app. For the boss demo, deploy both and share two links.
+Same steps as public app. For the demo, deploy both and share two links.
 
 ## For real Vezpr integration (post-demo)
 The "Save to ATS" button currently shows a success message (demo mode).
